@@ -191,6 +191,7 @@ class PhpCoreStubsProvider
             'libsodium',
             'libvirt-php',
             'lua',
+            'lz4',
             'mapscript',
             'meminfo',
             'mosquitto-php',
